@@ -1,0 +1,28 @@
+{
+  "db": {
+    "rules": [
+      { "path": "users", "read": "view", "write": "admin" },
+      { "path": "users/{self}", "write": "interact" },
+      { "path": "bans", "read": "view", "write": "admin" },
+      { "path": "live", "read": "view", "write": "interact" },
+      { "path": "announce", "read": "view", "write": "admin" },
+      { "path": "chats", "read": "view", "write": "interact" },
+      { "path": "status", "read": "view", "write": "admin" },
+      { "path": "status/{self}", "write": "interact" },
+      { "path": "channels", "read": "view", "write": "admin" },
+      { "path": "channels/{self}", "write": "interact" },
+      { "path": "follows", "read": "view", "write": "admin" },
+      { "path": "follows/{self}", "write": "interact" },
+      { "path": "pro", "read": "view", "write": "admin" },
+      { "path": "proreq", "read": "view", "write": "admin" },
+      { "path": "proreq/{self}", "write": "interact" },
+      { "path": "payhist", "read": "view", "write": "admin" },
+      { "path": "audit", "read": "admin", "write": "admin" },
+      { "path": "config", "read": "view", "write": "admin" }
+    ]
+  },
+  "desktop": {},
+  "room": {},
+  "sample": {},
+  "user": {}
+}

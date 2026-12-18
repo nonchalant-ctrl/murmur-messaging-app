@@ -1,0 +1,13 @@
+{
+  "name": "murmur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Murmur: a single-file messaging web app (vanilla HTML, CSS and JavaScript).",
+  "scripts": {
+    "start": "npx --yes serve@14 public -l 3000",
+    "test": "node scripts/smoke-test.js public/index.html"
+  },
+  "devDependencies": { "jsdom": "^31.3.0" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
